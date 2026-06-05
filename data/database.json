@@ -1,0 +1,19 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "ashli",
+            "email": "ashli@ashli.coj",
+            "project_ids": []
+        }
+    ],
+    "projects": [],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Build Menu System",
+            "project_id": 1,
+            "completed": false
+        }
+    ]
+}
